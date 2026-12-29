@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "927G56665N.com.pickleducks.capacitortest",
+          "927G56665N.com.pickleducks.app"
+        ],
+        "components": [
+          {
+            "/": "/game/*",
+            "comment": "Game pages, including the guest RSVP Sign In button target."
+          },
+          {
+            "/": "/g/*",
+            "comment": "SMS invitation short links."
+          }
+        ]
+      }
+    ]
+  }
+}
